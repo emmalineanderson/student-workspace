@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Budget Simulator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header>
+  <h1>Student Budget Simulator</h1>
+  <nav>
+    <a href="index.html">Simulator</a>
+    <a href="learn.html">Learn</a>
+    <a href="export.html">Export</a>
+  </nav>
+  <!-- DARK MODE BUTTON -->
+  <button id="darkToggle" aria-label="Toggle dark mode">🌙</button>
+</header>
+
+<main>
+  <section class="hero">
+    <h2>See your future bank account before it happens</h2>
+    <p>Understanding your inflows and outflows will be the starting point to proper budgeting.</p>
+  </section>
+
+  <section class="section">
+    <h3>Income</h3>
+    <div class="card">
+      <div class="row"><label>Savings from last month</label><input type="number" class="income" /></div>
+      <div class="row"><label>Student loans / OSAP</label><input type="number" class="income" /></div>
+      <div class="row"><label>Grants & scholarships</label><input type="number" class="income" /></div>
+      <div class="row"><label>Employment income</label><input type="number" class="income" /></div>
+      <div class="row"><label>Family support</label><input type="number" class="income" /></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h3>Expenses</h3>
+    <div class="card">
+      <h4>Living</h4>
+      <div class="row"><label>Rent / residence</label><input type="number" class="expense" /></div>
+      <div class="row"><label>Groceries / meal plan</label><input type="number" class="expense" /></div>
+      <div class="row"><label>Eating out</label><input type="number" class="expense" /></div>
+      <div class="row"><label>Phone plan</label><input type="number" class="expense" /></div>
+    </div>
+
+    <div class="card">
+      <h4>Education</h4>
+      <div class="row"><label>Tuition</label><input type="number" class="expense" /></div>
+      <div class="row"><label>Textbooks</label><input type="number" class="expense" /></div>
+      <div class="row"><label>Technology</label><input type="number" class="expense" /></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h3>Reality Check</h3>
+    <div class="summary">
+      <p>Monthly net income</p>
+      <strong id="net">$0</strong>
+      <div class="status" id="status"></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>This tool is for educational purposes only. Not financial advice.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

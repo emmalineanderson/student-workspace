@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Export – Student Budget Simulator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header>
+  <h1>Student Budget Simulator</h1>
+  <nav>
+    <a href="index.html">Simulator</a>
+    <a href="export.html">Export</a>
+    <a href="learn.html">Learn</a>
+  </nav>
+    <!-- DARK MODE BUTTON -->
+  <button id="darkToggle" aria-label="Toggle dark mode">🌙</button>
+</header>
+
+<main>
+  <h2>Your budget summary</h2>
+
+  <div class="card">
+    <p>Total income: <strong id="totalIncome">$—</strong></p>
+    <p>Total expenses: <strong id="totalExpenses">$—</strong></p>
+    <p>Net income: <strong id="netIncome">$—</strong></p>
+  </div>
+
+  <div class="export-buttons">
+    <button onclick="exportCSV()">Export to Excel</button>
+    <button onclick="window.print()">Save as PDF</button>
+  </div>
+</main>
+
+<footer>
+  <p>This tool is for educational purposes only. Not financial advice.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
